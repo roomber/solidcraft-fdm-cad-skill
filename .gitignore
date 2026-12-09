@@ -1,0 +1,14 @@
+# OS- ja editoritiedostot
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# Väliaikaiset tiedostot ja varmuuskopiot
+*.tmp
+*.bak
+*.swp
+*~
